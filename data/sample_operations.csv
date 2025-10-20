@@ -1,0 +1,1 @@
+anomaly_score,risk_level,frequency,recency,impact_score,true_risk\n0.72,3,12,0.8,0.65,1\n0.18,1,7,0.3,0.12,0\n0.91,5,19,0.95,0.89,1\n0.33,2,5,0.44,0.27,0\n0.55,4,10,0.78,0.56,1
